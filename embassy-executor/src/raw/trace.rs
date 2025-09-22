@@ -296,7 +296,7 @@ pub(crate) fn task_new(executor: &SyncExecutor, task: &TaskRef) {
         rtos_trace::trace::task_send_info(task.id(), info);
     }
 
-    #[cfg(feature = "rtos-trace")]
+    //#[cfg(feature = "rtos-trace")]
     TASK_TRACKER.add(*task);
 }
 
